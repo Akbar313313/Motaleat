@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ماجراجویی مطالعات اجتماعی ششم</title>
+<style>
+:root{--bg:#f1edff;--card:#fff;--tx:#1f1b3a;--pr:#6c47ff;--mut:#6b6880;--ln:#ddd6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#141232;--card:#241f4a;--tx:#f1eeff;--mut:#b4afd6;--ln:#4a4290}}
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none}
+body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:linear-gradient(160deg,var(--bg),color-mix(in srgb,var(--pr) 24%,var(--bg)));transition:background .6s;color:var(--tx);min-height:100vh;display:flex;justify-content:center;padding:12px;overflow-x:hidden}
+#app{width:100%;max-width:700px;position:relative;z-index:2}
+.bgf{position:fixed;font-size:34px;opacity:.13;animation:fl 14s linear infinite;z-index:0}
+@keyframes fl{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+.card{background:var(--card);border-radius:26px;padding:18px;box-shadow:0 12px 36px #6c47ff30;border-top:9px solid var(--pr);animation:pop .4s}
+@keyframes pop{from{transform:translateY(18px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+h1{margin:4px 0;font-size:25px;background:linear-gradient(90deg,#239f40,#e8590c,#da0000,#1c7ed6);-webkit-background-clip:text;background-clip:text;color:transparent}.mut{color:var(--mut);font-size:14px;line-height:2.1}
+.big{font-size:58px;text-align:center}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px;border-radius:14px;border:2px solid var(--ln);background:transparent;color:var(--tx);-webkit-user-select:text;user-select:text;margin-top:8px}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--pr);color:#fff;border:0;border-radius:16px;padding:12px 24px;font-size:18px;margin:12px 4px 0 0;box-shadow:0 5px 0 #0003}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #0003}
+.road{position:relative;height:34px;margin:0 6px 10px}
+.road b{position:absolute;top:15px;left:0;right:0;height:8px;border-radius:6px;background:var(--ln)}
+.road u{position:absolute;top:15px;right:0;height:8px;border-radius:6px;background:var(--pr);transition:width .5s;text-decoration:none}
+.road span{position:absolute;top:-2px;font-size:28px;transition:right .5s;transform:scaleX(-1)}
+.road em{position:absolute;left:-4px;top:-2px;font-size:26px;font-style:normal}
+.card{background:linear-gradient(180deg,color-mix(in srgb,var(--pr) 9%,var(--card)),var(--card) 140px)}
+@keyframes bn{0%{transform:scale(1)}50%{transform:scale(1.2)}100%{transform:scale(1.07)}}
+.opt.sel{animation:bn .25s}
+@keyframes pl{50%{transform:scale(1.15);color:#e03131}}
+.timer.lo{animation:pl .5s infinite}
+.xp{font-size:14px;font-weight:bold;color:var(--pr)}
+.intro{text-align:center;padding:34px 18px}.intro .big{font-size:84px;animation:bn .8s infinite alternate}
+.card::before{content:'';display:block;height:9px;border-radius:6px;margin:-8px 0 12px;background:linear-gradient(90deg,#239f40 33%,#fff 33% 66%,#da0000 66%);border:1px solid #0001}
+.opt:not(.sel):nth-child(4n+1){border-color:#ff8787;background:#ff878718}.opt:not(.sel):nth-child(4n+2){border-color:#ffa94d;background:#ffa94d18}.opt:not(.sel):nth-child(4n+3){border-color:#51cf66;background:#51cf6618}.opt:not(.sel):nth-child(4n){border-color:#4dabf7;background:#4dabf718}
+.av{display:flex;flex-direction:column;align-items:center;font-size:30px}.av small{font-size:12px}
+.cam{position:fixed;bottom:12px;left:12px;width:84px;height:84px;border-radius:50%;overflow:hidden;border:3px solid #e03131;z-index:7;box-shadow:0 4px 16px #0005;display:none;background:#000}
+.cam video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.cam i{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:9px;height:9px;border-radius:50%;background:#ff2b2b;animation:rc 1s infinite}
+@keyframes rc{50%{opacity:.15}}
+.arrow{position:fixed;top:38%;left:-120px;font-size:44px;z-index:8;pointer-events:none;animation:ar .9s ease-in forwards;filter:drop-shadow(0 0 6px #ffd43b)}
+@keyframes ar{to{left:110vw}}
+.chip{display:inline-block;background:var(--pr);color:#fff;border-radius:20px;padding:3px 12px;font-size:13px;margin-left:4px}
+.chip.k{background:#ffffff00;color:var(--pr);border:2px solid var(--pr)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px}
+.timer{font-weight:bold;font-size:21px;white-space:nowrap}
+.bar{height:13px;border-radius:9px;background:var(--ln);overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;width:100%;transition:width .25s linear,background .3s}
+.q{font-size:20px;font-weight:bold;margin:4px 0}.sub{color:var(--mut);font-size:14px;margin-bottom:12px}
+.tx{background:var(--ln)66;border-right:5px solid var(--pr);padding:10px 12px;border-radius:12px;line-height:2.1;margin-bottom:12px;font-size:15px}
+.part{border:2px solid var(--ln);border-radius:16px;padding:12px;margin-bottom:11px}
+.part p{margin:0 0 10px;line-height:2.1;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt,.tok,.av{border:2px solid var(--ln);background:transparent;color:var(--tx);border-radius:13px;padding:8px 14px;font-size:16px;transition:.15s}
+.opt.sel,.av.sel{background:var(--pr);color:#fff;border-color:var(--pr);transform:scale(1.07)}
+.av{font-size:30px;padding:6px 14px}
+.tf .opt{flex:1;font-size:18px;padding:12px}
+.slot{min-height:58px;border:2px dashed var(--pr);border-radius:14px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.warn{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;z-index:9;padding:20px}
+.warn div{background:var(--card);padding:26px;border-radius:22px;text-align:center;max-width:420px}
+.cf{position:fixed;top:-30px;font-size:26px;animation:fall 3.5s linear forwards;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+#ts{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--pr);color:#fff;padding:10px 22px;border-radius:30px;font-size:17px;opacity:0;transition:.3s;z-index:6;pointer-events:none}
+#mu{position:fixed;top:10px;left:10px;z-index:7;background:var(--card);border:2px solid var(--ln);border-radius:50%;width:42px;height:42px;font-size:20px}
+</style></head><body><button id="mu">🔊</button><div class="cam" id="cam"><video id="pv" muted playsinline autoplay></video><i></i></div><div id="ts"></div><div id="app"></div>
+<div class="warn" id="w"><div><div class="big">⚠️</div><h2>از صفحه‌ی آزمون بیرون رفتی!</h2><p id="wt"></p><button class="btn" onclick="w.style.display='none'">برمی‌گردم</button></div></div>
+<script>
+const K="Ar!ya#6.9Qz";
+const dec=s=>{const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new TextDecoder().decode(b.map((x,i)=>x^K.charCodeAt(i%K.length)))};
+const enc=t=>{const b=new TextEncoder().encode(t);let r='';b.forEach((x,i)=>r+=String.fromCharCode(x^K.charCodeAt(i%K.length)));return btoa(r)};
+const hs=s=>{let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)};
+const norm=n=>n.replace(/[\s\u200c\u200d\u0640]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک').toLowerCase();
+const lc=n=>String([...hs(norm(n)+K+'L')].reduce((a,c)=>(a*37+c.charCodeAt(0))%90000,7)+10000);
+const SC=i=>String([...hs('S'+i+K)].reduce((a,c)=>(a*37+c.charCodeAt(0))%90000,7)+10000);const SCs=()=>[...Array(30)].map((_,i)=>SC(i+1));
+const en=s=>s.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+const A=JSON.parse(dec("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"));
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const P=(t,o)=>({t,o});const TF=['درست','نادرست'];
+const LC={7:['#b45309','درس ۷ · طلای سیاه'],8:['#2f9e44','درس ۸ · انرژی را بهتر مصرف کنیم'],9:['#7048e8','درس ۹ · پیشرفت‌های علمی مسلمانان']};
+const O3=['سوخت فسیلی','انرژی نو','انرژی هسته‌ای'];
+const SC5=['زکریای رازی','جابر بن حیان','ابوریحان بیرونی','خیام','ابوعلی سینا'];
+const Q=[
+{L:7,e:'🛢️',k:'درک مطلب',h:'من کیستم؟',sub:'معما را حل کن!',s:60,tx:'«میلیون‌ها سال پیش از بقایای جانوران و گیاهان کف دریاهای قدیمی ساخته شدم. گرما و فشار زیاد و تغییرات شیمیایی مرا به این شکل درآورد. بنزین و گازوئیل از مشتقات من هستند. به من «طلای سیاه» می‌گویند.»',p:[P('من کیستم؟',['نفت','آب','باد','خورشید']),P('من جزو کدام گروه انرژی هستم؟',O3)]},
+{L:7,e:'🔋',k:'گروه‌های انرژی',h:'هر منبع انرژی در کدام گروه است؟',sub:'سه گروه عمده‌ی انرژی را به یاد بیاور.',s:60,p:[P('انرژی باد',O3),P('گاز طبیعی',O3),P('شکافتن هسته‌ی اتم اورانیم',O3),P('زغال‌سنگ',O3)]},
+{L:7,e:'⚡',k:'درست/نادرست',h:'تند و تیز',sub:'سریع تصمیم بگیر!',s:60,tf:1,p:[P('بیشترین انرژی مورد نیاز ما از سوخت‌های فسیلی به دست می‌آید.',TF),P('بنزین و گازوئیل از مشتقات نفت هستند.',TF),P('اولین چاه نفت ایران در شیراز حفر شد.',TF),P('امروز استخراج و پالایش نفت ایران توسط متخصصان ایرانی انجام می‌شود.',TF)]},
+{L:7,e:'💡',k:'برق',h:'برق از کجا می‌آید؟',sub:'برق حرارتی یا برق آبی؟',s:100,p:[P('برق حرارتی چگونه تولید می‌شود؟',['با سوزاندن سوخت فسیلی، آب را بخار می‌کنند و بخار توربین را می‌چرخاند','با بستن سد روی رودخانه و فشار آب','با تابش مستقیم نور خورشید','با شکافتن هسته‌ی اتم']),P('برق آبی چگونه تولید می‌شود؟',['با بستن سد روی رودهای پرآب و حرکت توربین‌ها با فشار آب','با سوزاندن نفت کوره','با وزش باد','با سوزاندن گاز']),P('بیشتر برق ایران از کدام نوع است؟',['حرارتی','آبی','بادی','خورشیدی']),P('چرا تولید برق آبی در ایران کمتر از برق حرارتی است؟',['ایران کم‌باران است و منابع آبی محدودی دارد','ایران رود ندارد','ساختن سد ممنوع است','ایران گاز ندارد']),P('برای حفظ محیط زیست کدام بهتر است؟',['برق آبی، چون آلودگی ایجاد نمی‌کند','برق حرارتی، چون دود ندارد','هر دو یکسان‌اند','هیچ‌کدام'])]},
+{L:7,e:'🗺️',k:'نقشه',h:'نفت و گاز در نقشه‌ی ایران',sub:'استان درست را پیدا کن.',s:80,p:[P('اولین چاه نفت ایران در مسجد سلیمان حفر شد؛ این شهر در کدام استان است؟',['خوزستان','گیلان','یزد','اردبیل']),P('منابع گاز عسلویه و کنگان در کدام استان قرار دارند؟',['بوشهر','کرمان','فارس','مازندران']),P('منابع گاز خانگیران (سرخس) در کدام استان است؟',['خراسان رضوی','هرمزگان','خوزستان','سیستان و بلوچستان']),P('منابع گاز سرخون در کدام استان است؟',['هرمزگان','البرز','همدان','قم']),P('بیشتر منابع نفتی غرب ایران در کدام استان ذخیره شده است؟',['کرمانشاه','گلستان','زنجان','سمنان'])]},
+{L:7,e:'🏭',k:'ترتیب',h:'مسیر نفت',sub:'مراحل را از چاه تا مصرف به ترتیب بچین (روی هر مرحله بزن).',s:60,order:['استخراج نفت خام از چاه','انتقال با لوله به پالایشگاه','تصفیه و تولید فراورده‌ها (بنزین، گازوئیل...)','انتقال با لوله به نقاط مختلف کشور','مصرف در خودرو و کارخانه']},
+{L:7,e:'⛽',k:'میدان‌ها',h:'میدان‌های نفت و گاز',sub:'نام میدان‌ها را به یاد بیاور.',s:45,p:[P('کدام میدان نفتی در جنوب غربی ایران است؟',['مارون','خانگیران','عسلویه','سرخس']),P('کدام میدان نفتی در خلیج فارس قرار دارد؟',['ساسان','اهواز','مارون','گچساران']),P('کدام یک میدان گازی ایران است؟',['عسلویه','دهلران','آغاجاری','بی‌بی‌حکیمه'])]},
+{L:8,e:'☀️',k:'درک مطلب',h:'من کیستم؟',sub:'معما را حل کن!',s:45,tx:'«من هرگز تمام نمی‌شوم. هر روز از آسمان به زمین می‌تابم و می‌توانم آب را گرم کنم یا برق بسازم. برادرم در جاهایی که بیشتر سال می‌وزد، توربین‌ها را می‌چرخاند و برق تولید می‌کند.»',p:[P('من کیستم؟',['خورشید','نفت','زغال‌سنگ','اورانیم']),P('برادرم کیست؟',['باد','گاز','سد','بنزین'])]},
+{L:8,e:'🔍',k:'تعریف',h:'کارآگاه انرژی',sub:'تعریف درست را پیدا کن.',s:80,p:[P('منابع غیرقابل تجدید یعنی:',['منابعی مثل سوخت‌های فسیلی که با استخراج تمام می‌شوند','منابعی که هرگز تمام نمی‌شوند','منابعی که فقط در دریا هستند','منابعی که ارزان هستند']),P('انرژی‌های نو یعنی:',['منابعی که تمام نمی‌شوند؛ مثل آب، باد و خورشید','سوخت‌های فسیلی','منابعی که با استخراج تمام می‌شوند','منابعی که فقط شب‌ها پیدا می‌شوند']),P('انرژی هسته‌ای از چه به دست می‌آید؟',['شکافتن هسته‌ی اتم بعضی عناصر مثل اورانیم','سوزاندن زغال‌سنگ','وزش باد','تابش خورشید']),P('مهم‌ترین منبع مصرف انرژی در دنیای امروز چیست؟',['سوخت‌های فسیلی','باد','خورشید','آب'])]},
+{L:8,e:'🎯',k:'درست/نادرست',h:'تند و تیز',sub:'درست یا نادرست؟',s:55,tf:1,p:[P('از انرژی باد در جاهایی که بیشتر سال باد می‌وزد استفاده می‌شود.',TF),P('آبگرمکن خورشیدی از انرژی‌های نو استفاده می‌کند.',TF),P('سوخت‌های فسیلی در چند روز تشکیل می‌شوند.',TF),P('انرژی هسته‌ای از سوزاندن زغال‌سنگ به دست می‌آید.',TF)]},
+{L:8,e:'🧪',k:'دسته‌بندی',h:'نو، فسیلی یا هسته‌ای؟',sub:'هر مورد را در گروه درستش بگذار.',s:60,p:[P('آبگرمکن خورشیدی',O3),P('بنزین',O3),P('توربین بادی',O3),P('زغال‌سنگ',O3),P('نیروگاه اتمی',O3)]},
+{L:8,e:'🤔',k:'چرا؟',h:'چرا انرژی نو؟',sub:'دلیل درست را پیدا کن.',s:70,p:[P('چرا امروزه تلاش می‌شود انرژی‌های نو جایگزین سوخت‌های فسیلی شوند؟',['چون سوخت‌های فسیلی میلیون‌ها سال طول می‌کشد تا ساخته شوند، اما انرژی‌های نو تمام نمی‌شوند','چون سوخت فسیلی ارزان‌تر است','چون سوخت فسیلی تمام‌نشدنی است','چون انرژی نو فقط در شب پیدا می‌شود']),P('انرژی خورشیدی در کشور ما چه کاربردی دارد؟',['گرم کردن هوا یا آب و تولید برق','ساختن بنزین','حفر چاه نفت','تولید زغال‌سنگ']),P('انرژی باد در چه جاهایی به کار می‌رود؟',['جاهایی که بیشتر سال باد می‌وزد','فقط در غارها','فقط در دریا','در جاهایی که هیچ‌وقت باد نمی‌وزد'])]},
+{L:8,e:'🦸',k:'صرفه‌جویی',h:'قهرمان صرفه‌جویی',sub:'در هر موقعیت چه می‌کنی؟',s:65,p:[P('از اتاق بیرون می‌روی و چراغ روشن است؛ چه می‌کنی؟',['چراغ را خاموش می‌کنم','روشن می‌گذارم','کولر را روشن می‌کنم','در را باز می‌گذارم']),P('کدام کار مصرف سوخت خانه را در زمستان کم می‌کند؟',['عایق‌بندی در و پنجره‌ها','باز گذاشتن پنجره‌ها','روشن گذاشتن بخاری در اتاق خالی','بالا بردن دمای شوفاژ']),P('برای رفتن به مغازه‌ی نزدیک بهتر است:',['پیاده یا با دوچرخه بروم','با خودرو بروم','با موتور بروم','تاکسی بگیرم']),P('کدام لامپ انرژی کمتری مصرف می‌کند؟',['لامپ کم‌مصرف (LED)','لامپ‌های قدیمی پرمصرف','هر دو یکسان','هیچ‌کدام'])]},
+{L:8,e:'✍️',k:'املا',h:'املای شکارچی',sub:'شکل درست نوشتن را انتخاب کن.',s:55,p:[P('باید در ........ برق دقت کنیم.',['مصرف','مسرف','مصراف']),P('........ در مصرف انرژی کار عاقلانه‌ای است.',['صرفه‌جویی','سرفه‌جویی','صرفه‌جوی']),P('نیروگاه ........ از شکافتن اتم‌ها انرژی می‌گیرد.',['هسته‌ای','حسته‌ای','هصته‌ای']),P('آبگرمکن ........ از نور آفتاب استفاده می‌کند.',['خورشیدی','خورشیتی','خرشیدی'])]},
+{L:9,e:'🔭',k:'دانشمندان',h:'من کدام دانشمندم؟',sub:'هر معما را به دانشمندش برسان.',s:65,p:[P('من کاشف الکل هستم.',SC5),P('ده‌ها کتاب درباره‌ی علم شیمی (کیمیا) نوشتم و شهرت جهانی دارم.',SC5),P('فیلسوف و ریاضی‌دانم و در تاریخ و جغرافیا هم مهارت داشتم؛ مجسمه‌ام در پارک لاله‌ی تهران است.',SC5),P('من و خوارزمی از ریاضی‌دانان ایرانی مشهور دوره‌ی اسلامی هستیم.',SC5)]},
+{L:9,e:'⚡',k:'درست/نادرست',h:'تند و تیز',sub:'سریع تصمیم بگیر!',s:55,tf:1,p:[P('مبدأ تاریخ مسلمانان، هجرت پیامبر (ص) از مکه به مدینه است.',TF),P('به هر صد سال یک سده (قرن) می‌گویند.',TF),P('در دوره‌ی اسلامی زبان علمی جهان، زبان عربی بود.',TF),P('اسلام در قاره‌ی آمریکا گسترش یافت.',TF)]},
+{L:9,e:'⏳',k:'خط زمان',h:'قرن‌ها و سده‌ها',sub:'روی خط زمان دقت کن.',s:80,p:[P('قرن اول هجری از سال ........ تا ........ است.',['یکم تا صدم','صدم تا دویستم','۱۰۱ تا ۲۰۰','یکم تا پنجاهم']),P('سال‌های ۱ تا ۵۰ هر قرن چه نام دارد؟',['نیمه‌ی اول قرن','نیمه‌ی دوم قرن','یک سده','یک دهه']),P('سال ۷۵ هجری در کدام نیمه‌ی قرن اول است؟',['نیمه‌ی دوم','نیمه‌ی اول','نیمه‌ی سوم','قرن دوم']),P('سال ۲۵۱ هجری (تولد رازی) در کدام قرن است؟',['قرن سوم','قرن دوم','قرن چهارم','قرن پنجم']),P('سال ۴۳۰ هجری در کدام قرن است؟',['قرن پنجم','قرن چهارم','قرن ششم','قرن سوم'])]},
+{L:9,e:'📅',k:'ترتیب',h:'خط زمان دانشمندان',sub:'دانشمندان را از قدیمی‌ترین تا جدیدترین (به ترتیب تولد) بچین.',s:50,order:['زکریای رازی (۲۵۱ ه‍.ق)','ابوریحان بیرونی (۳۶۲ ه‍.ق)','خیام (۴۲۹ ه‍.ق)']},
+{L:9,e:'🧩',k:'معنی',h:'معنی واژه‌ها',sub:'معنی درست را پیدا کن.',s:65,p:[P('سده',['صد سال','ده سال','هزار سال','یک سال']),P('حکیم (در دوره‌ی اسلامی)',['دانشمندی که علوم مختلف را می‌دانست و در چند علم استاد بود','پزشک شهر','نویسنده‌ی کتاب‌ها','سرباز']),P('کانون علمی',['مرکز و جایگاه علم و دانش','باغ‌های بزرگ','بازار قدیمی','مسجد بزرگ']),P('مبدأ تاریخ مسلمانان',['هجرت پیامبر (ص) از مکه به مدینه','تولد پیامبر (ص)','فتح ایران','ساخت کعبه'])]},
+{L:9,e:'📚',k:'دانش',h:'پیشرفت‌های علمی',sub:'جواب درست را پیدا کن.',s:65,p:[P('واژه‌ی «شیمی» از کدام کلمه گرفته شده است؟',['کیمیا','کیهان','کمیاب','شیمیایی']),P('خوارزمی و خیام در کدام علم مشهورند؟',['ریاضی','پزشکی','کشاورزی','ورزش']),P('کتاب معروف ابوعلی سینا در پزشکی کدام است؟',['قانون','الحاوی','گلستان','شاهنامه']),P('مسلمانان در پیشرفت علمی تحت تأثیر کدام بودند؟',['قرآن و تعالیم اسلام که به تفکر و آموختن اهمیت می‌داد','فقط ثروت','فقط جنگ','هیچ‌کدام'])]},
+{L:9,e:'🌍',k:'نقشه',h:'گسترش اسلام در جهان',sub:'به نقشه‌ی درس دقت کن.',s:60,p:[P('اسلام در کدام قاره‌ها گسترش یافت؟',['آسیا، اروپا و آفریقا','فقط آسیا','فقط اروپا','آمریکا و استرالیا']),P('ایران در کدام قاره است؟',['آسیا','اروپا','آفریقا','آمریکا']),P('اسلام در اروپا به کدام کشور راه یافت؟',['اسپانیا','مصر','اندونزی','لیبی']),P('اسلام در آفریقا به کدام کشور راه یافت؟',['مصر','اسپانیا','ایران','قزاقستان'])]},
+{L:9,e:'📝',k:'پرسش باز',h:'نویسنده‌ی خلاق',sub:'این بخش را معلم نمره می‌دهد.',s:150,text:1,tx:'دو انرژی نو را نام ببر و بنویس چرا از سوخت‌های فسیلی بهترند. سپس بنویس یکی از دانشمندان مسلمان چه کاری کرده است.'}
+];
+const NEED_CAM=true;
+let stm=null,rec=null,chunks=[],MT='',drawT=null;
+async function initCam(){if(!NEED_CAM)return;
+stm=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:320},height:{ideal:240},facingMode:'user'},audio:true});
+const pv=$('#pv');pv.srcObject=stm;await pv.play().catch(()=>{});$('#cam').style.display='block';
+const cv=document.createElement('canvas');cv.width=320;cv.height=240;const cx=cv.getContext('2d');
+drawT=setInterval(()=>{const vw=pv.videoWidth||320,vh=pv.videoHeight||240,k=Math.max(320/vw,240/vh),w=vw*k,h=vh*k;cx.drawImage(pv,(320-w)/2,(240-h)/2,w,h);
+cx.fillStyle='#000a';cx.fillRect(0,0,320,24);cx.fillRect(0,216,320,24);cx.fillStyle='#fff';cx.font='bold 15px Tahoma,sans-serif';cx.direction='rtl';cx.textAlign='right';
+cx.fillText((ST.name||'')+' · سؤال '+fa(Math.min(cur+1,Q.length)),312,17);cx.textAlign='left';cx.direction='ltr';cx.font='13px Tahoma,sans-serif';cx.fillText(new Date().toLocaleTimeString('fa-IR'),8,233);cx.fillStyle='#ff3b3b';cx.beginPath();cx.arc(300,228,5,0,7);cx.fill()},83);
+const out=cv.captureStream(12);stm.getAudioTracks().forEach(t=>out.addTrack(t));
+MT=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m))||'';
+rec=new MediaRecorder(out,MT?{mimeType:MT,videoBitsPerSecond:150000,audioBitsPerSecond:24000}:{videoBitsPerSecond:150000});
+rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};rec.start(10000);
+stm.getTracks().forEach(t=>t.onended=()=>{if(!done)flag()})}
+function killCam(){clearInterval(drawT);try{stm&&stm.getTracks().forEach(t=>t.stop())}catch(e){}$('#cam').style.display='none'}
+function stopRec(){if(!rec||rec.state=='inactive'){killCam();return vdUI(null)}
+rec.onstop=()=>{killCam();vdUI(new Blob(chunks,{type:(MT||'video/webm').split(';')[0]}))};try{rec.stop()}catch(e){killCam();vdUI(null)}}
+function vdUI(b){const d=$('#vd');if(!d)return;if(!b||!b.size){d.innerHTML=NEED_CAM?'⚠️ ویدیو ضبط نشد. موضوع را به معلمت بگو.':'';return}
+const mp=b.type.includes('mp4'),fn='social6-'+ST.name.replace(/\s+/g,'-')+(mp?'.mp4':'.webm'),f=new File([b],fn,{type:b.type}),mb=(b.size/1048576).toFixed(1);
+d.innerHTML=`<b>🎥 ویدیوی آزمون آماده است (${fa(mb)} مگابایت)</b><br>${mp?'':'این دستگاه ویدیو را با قالب WebM ذخیره کرد (با مرورگر کروم یا VLC باز می‌شود).<br>'}تا ویدیو را نفرستاده‌ای صفحه را نبند.<br>${navigator.canShare&&navigator.canShare({files:[f]})?'<button class="btn" id="sv" style="background:#e8590c">ارسال فیلم 📤</button>':''}<button class="btn" id="dv" style="background:#12a37f">ذخیره‌ی فیلم 💾</button>`;
+const sv=$('#sv');if(sv)sv.onclick=()=>navigator.share({files:[f],title:fn}).catch(()=>{});
+$('#dv').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=fn;a.click()}}
+const AV=[['⚡','انرژی'],['🔭','ستاره‌شناس'],['⚗️','جابر'],['🩺','رازی']];
+const shoot=()=>{const a=document.createElement('div');a.className='arrow';a.textContent='⚡✨';document.body.appendChild(a);setTimeout(()=>a.remove(),1000)};
+let seen={},ST={av:'⚡',xp:0},cur=0,left=0,tm=null,vio=0,sel=[],ord=[],done=false,t0=0,mute=false,cop=false,AC=null;
+const $=s=>document.querySelector(s),app=$('#app');
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+Q.forEach(q=>{q.s=Math.round(q.s*1.3/5)*5;if(q.p&&!q.tf)q.p.forEach(x=>x.o=sh(x.o));if(q.order)q.order=sh(q.order)});
+const bp=(f,d=.08)=>{if(mute)return;try{AC=AC||new(window.AudioContext||webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;g.gain.value=.06;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}};
+$('#mu').onclick=()=>{mute=!mute;$('#mu').textContent=mute?'🔇':'🔊'};
+for(let i=0;i<9;i++){const s=document.createElement('div');s.className='bgf';s.textContent=['🛢️','⚡','☀️','🌬️','🔭','📚','⚗️','💡','🌍'][i];s.style.left=(i*11+2)+'%';s.style.animationDelay=(-i*1.7)+'s';document.body.appendChild(s)}
+let st=null;try{st=localStorage.getItem('exam6s')}catch(e){}
+if(location.hash=='#teacher'){try{localStorage.removeItem('exam6s')}catch(e){}st=null}
+const road=i=>{const p=i/Q.length*100;return `<div class="road"><b></b><u style="width:${p}%"></u><span style="right:calc(${p}% - 8px)">${ST.av}</span><em>🏆</em></div>`};
+function cpy(t,b){const ok=()=>b.textContent='کپی شد ✅';const fb=()=>{const a=$('#cd');a.focus();a.select();a.setSelectionRange(0,99999);try{document.execCommand('copy')?ok():b.textContent='دستی انتخاب و کپی کن 👆'}catch(e){b.textContent='دستی انتخاب و کپی کن 👆'}};
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok).catch(fb);else fb()}
+function codeBox(c){cop=true;return `<textarea id="cd" readonly rows="6" dir="ltr" style="font-size:12px">${c}</textarea><button class="btn" id="cp">کپی کد 📋</button><button class="btn" id="dl" style="background:#12a37f">ذخیره به‌صورت فایل 💾</button>${navigator.share?'<button class="btn" id="sd" style="background:#1c7ed6">ارسال 📤</button>':''}`}
+function bindCode(c){$('#cp').onclick=e=>cpy(c,e.target);$('#dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/plain'}));a.download='my-exam-code.txt';a.click()};const s=$('#sd');if(s)s.onclick=()=>navigator.share({text:c}).catch(()=>{});$('#cd').onclick=()=>{$('#cd').select()}}
+function codeScreen(c){app.innerHTML=`<div class="card"><div class="big">📨</div><h1 style="text-align:center">کد آزمون تو</h1><p class="mut">اگر دکمه‌ی کپی کار نکرد، روی کادر بزن، همه‌ی متن انتخاب می‌شود؛ آن را کپی کن (یا فایل را ذخیره کن) و برای معلمت بفرست.</p>${codeBox(c)}</div>`;bindCode(c)}
+function start0(){
+if(st&&st!=='1')return codeScreen(st);
+app.innerHTML=`<div class="card"><div class="big">🛢️⚡🔭</div><h1 style="text-align:center">ماجراجویی مطالعات اجتماعی ششم</h1><p class="mut">درس ۷ طلای سیاه · درس ۸ انرژی را بهتر مصرف کنیم · درس ۹ پیشرفت‌های علمی مسلمانان<br>⏱ هر سؤال زمان مخصوص خودش را دارد؛ بعد از پایان زمان خودکار می‌رود سؤال بعد.<br>🚫 برگشت به سؤال قبلی ممکن نیست · 👀 بیرون رفتن از صفحه ثبت می‌شود.<br>🔑 هر دانش‌آموز فقط یک بار می‌تواند آزمون بدهد.<br>📷🎤 برای امنیت آزمون، دوربین و میکروفون روشن می‌شود و فیلم آزمون (با نام تو) ضبط می‌شود. فیلم فقط روی دستگاه خودت می‌ماند و آخر آزمون خودت آن را برای معلم می‌فرستی.</p>
+${st?'<p style="color:#e03131"><b>این آزمون قبلاً روی این دستگاه شروع شده است. با معلمت صحبت کن.</b></p>':`<p class="mut" style="margin-bottom:0">قهرمانت را انتخاب کن:</p><div class="opts" id="avs">${AV.map(a=>`<button class="av ${a[0]==ST.av?'sel':''}" data-a="${a[0]}">${a[0]}<small>${a[1]}</small></button>`).join('')}</div><input id="nm" placeholder="نام و نام خانوادگی (همان که معلم ثبت کرده)" autocomplete="off"><input id="ac" placeholder="رمز ورود (از معلمت بگیر)" inputmode="numeric" autocomplete="off"><p id="er" style="color:#e03131;margin:6px 0 0"></p><button class="btn" id="go">شروع ماجراجویی 🚀</button>`}</div>`;
+if(st)return;document.querySelectorAll('.av').forEach(b=>b.onclick=()=>{ST.av=b.dataset.a;document.querySelectorAll('.av').forEach(x=>x.classList.toggle('sel',x==b));bp(600)});
+$('#go').onclick=async()=>{const n=$('#nm').value.trim(),c=en($('#ac').value.trim());if(n.length<3)return $('#er').textContent='نام خود را کامل بنویس.';if(c!==lc(n)&&!SCs().includes(c))return $('#er').textContent='نام یا رمز ورود درست نیست.';
+try{await initCam()}catch(e){return $('#er').textContent='برای شروع باید اجازه‌ی دوربین و میکروفون را بدهی (از تنظیمات مرورگر یا آیکن قفل کنار آدرس) و دوباره امتحان کنی.'}
+ST.name=n;ST.lc=c;t0=Date.now();try{localStorage.setItem('exam6s','1')}catch(e){}try{document.documentElement.requestFullscreen()}catch(e){}bp(700,.2);show(0)}}
+const IN={7:['🛢️⛽','مأموریت اول: کشف طلای سیاه','درس ۷ · طلای سیاه · از چاه نفت تا پالایشگاه!'],8:['💡☀️','مأموریت دوم: قهرمان انرژی','درس ۸ · انرژی را بهتر مصرف کنیم · 🌬️'],9:['🔭📚','مأموریت آخر: دانشمندان بزرگ','درس ۹ · پیشرفت‌های علمی مسلمانان · ⚗️']};
+function show(i){cur=i;if(i>=Q.length)return fin();const q=Q[i];
+if(!seen[q.L]){seen[q.L]=1;const n=IN[q.L];document.documentElement.style.setProperty('--pr',LC[q.L][0]);bp(660,.15);setTimeout(()=>bp(880,.2),180);app.innerHTML=`<div class="card intro"><div class="big">${n[0]}</div><h1>${n[1]}</h1><p class="mut">${n[2]}<br>آماده‌ای؟ ${ST.av}</p><button class="btn" id="gx">بزن بریم! 🚀</button></div>`;let go=0;const f=()=>{if(go)return;go=1;show(i)};$('#gx').onclick=f;setTimeout(f,3000);return}
+sel=[];ord=[];left=q.s;const c=LC[q.L];document.documentElement.style.setProperty('--pr',c[0]);
+let h=`<div class="card">${road(i)}<div class="top"><span><span class="chip">${c[1]}</span><span class="chip k">${q.k}</span></span><span class="xp">⭐ ${fa(ST.xp)}</span><span class="timer" id="tt"></span></div><div class="bar"><i id="bi"></i></div><div class="q">${q.e} ${q.h}</div><div class="sub">${q.sub} · سؤال ${fa(i+1)} از ${fa(Q.length)}</div>`;
+if(q.tx)h+=`<div class="tx">${q.tx}</div>`;
+if(q.p)q.p.forEach((x,k)=>{h+=`<div class="part"><p>${x.t}</p><div class="opts ${q.tf?'tf':''}">`+x.o.map(o=>`<button class="opt" data-k="${k}" data-o="${o}">${q.tf&&o=='درست'?'✅ ':q.tf&&o=='نادرست'?'❌ ':''}${o}</button>`).join('')+`</div></div>`});
+if(q.order)h+=`<div class="slot" id="sl"></div><div class="opts" id="pool"></div>`;
+if(q.text)h+=`<textarea id="tx" rows="6" placeholder="اینجا بنویس..."></textarea>`;
+h+=`<button class="btn" id="nx">${i==Q.length-1?'پایان آزمون ✅':'سؤال بعد ⬅️'}</button></div>`;app.innerHTML=h;
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;sel[k]=b.dataset.o;bp(520,.05);document.querySelectorAll(`.opt[data-k="${k}"]`).forEach(x=>x.classList.toggle('sel',x==b))});
+if(q.order)drawOrd();const tx=$('#tx');if(tx)['paste','copy','cut','drop'].forEach(e=>tx.addEventListener(e,ev=>ev.preventDefault()));
+$('#nx').onclick=next;tick();clearInterval(tm);tm=setInterval(()=>{left-=.25;tick();if(left<=5&&left>0&&Math.abs(left-Math.round(left))<.01)bp(300,.06);if(left<=0)next()},250)}
+function tick(){const q=Q[cur],r=Math.max(0,Math.ceil(left)),f=left/q.s;$('#tt').textContent='⏱ '+fa(Math.floor(r/60))+':'+fa(String(r%60).padStart(2,'0'));$('#tt').classList.toggle('lo',f<.2);const b=$('#bi');b.style.width=(f*100)+'%';b.style.background=f<.25?'#e03131':f<.5?'#f59f00':'#12b886'}
+function drawOrd(){const q=Q[cur];$('#sl').innerHTML=ord.map((t,i)=>`<button class="tok" data-i="${i}" style="background:var(--pr);color:#fff;border-color:var(--pr)">${t}</button>`).join('');
+$('#pool').innerHTML=q.order.filter(t=>!ord.includes(t)).map(t=>`<button class="tok" data-t="${t}">${t}</button>`).join('');
+document.querySelectorAll('#sl .tok').forEach(b=>b.onclick=()=>{ord.splice(+b.dataset.i,1);drawOrd()});
+document.querySelectorAll('#pool .tok').forEach(b=>b.onclick=()=>{ord.push(b.dataset.t);bp(520,.05);drawOrd()})}
+function toast(){const t=$('#ts'),m=['آفرین! 🌟','ثبت شد ✅','ادامه بده قهرمان! 💪','عالی بود! ✨','مأموریت بعدی! 🚀'];t.textContent=m[Math.random()*m.length|0];t.style.opacity=1;setTimeout(()=>t.style.opacity=0,900)}
+function next(){clearInterval(tm);const q=Q[cur];
+if(q.p)ST['a'+cur]=q.p.map((x,k)=>sel[k]||null);else if(q.order)ST['a'+cur]=ord.slice();else if(q.text)ST['a'+cur]=($('#tx').value||'').trim();
+const g=ST['a'+cur];if(Array.isArray(g))ST.xp+=g.filter(Boolean).length;else if(g)ST.xp+=2;bp(800,.1);shoot();toast();show(cur+1)}
+function fin(){if(done)return;done=true;clearInterval(tm);let ok=0,tot=0,wrong=[];
+Q.forEach((q,i)=>{if(q.text)return;const a=A[i],g=ST['a'+i];
+if(q.order){tot++;if(g&&g.join('|')==a[0])ok++;else wrong.push(`${i+1}`)}
+else q.p.forEach((x,k)=>{tot++;if(g&&g[k]==a[k])ok++;else wrong.push(`${i+1}-${k+1}`)})});
+const sc=+(ok/tot*20).toFixed(1),sec=Math.round((Date.now()-t0)/1000),x=ST['a'+(Q.length-1)]||'';
+const o={n:ST.name,i:ST.lc,s:sc,k:ok,t:tot,v:vio,u:sec,w:wrong,x:x,d:new Date().toLocaleString('fa-IR')};o.h=hs(o.n+'|'+o.s+'|'+o.k+'|'+o.v+'|'+K);
+const code='AR6-'+enc(JSON.stringify(o));try{localStorage.setItem('exam6s',code)}catch(e){}
+try{document.exitFullscreen()}catch(e){}document.documentElement.style.setProperty('--pr','#6c47ff');shoot();[523,659,784,1047].forEach((f,i)=>setTimeout(()=>bp(f,.2),i*160));
+for(let i=0;i<30;i++){const s=document.createElement('span');s.className='cf';s.textContent=['🎉','⭐','🏆','🌟','💡','🔭','⚡','📚'][i%8];s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*1.5+'s';document.body.appendChild(s)}
+const rk=sc>=18?'نابغه‌ی مطالعات اجتماعی 🏆':sc>=15?'قهرمان انرژی ⚡':sc>=12?'دانشمند جوان 🔬':'در مسیر دانشمندی 💪';
+app.innerHTML=`<div class="card"><div class="big">${sc>=15?'🏆':sc>=12?'🌟':'💪'}</div><h1 style="text-align:center">آفرین ${ST.name}!</h1><p class="mut" style="text-align:center">آزمون تمام شد 🎉<br>لقب تو: <b>${rk}</b><br>نمره‌ی بخش تستی: <b style="font-size:28px;color:var(--pr)">${fa(sc)}</b> از ۲۰<br>سؤال نگارش را معلم نمره می‌دهد.</p><p class="mut">کد زیر را برای معلمت بفرست (اگر کپی نشد، روی کادر بزن یا فایل را ذخیره کن):</p>${codeBox(code)}<hr><div id="vd" class="mut">⏳ در حال آماده‌سازی ویدیو...</div></div>`;bindCode(code);stopRec()}
+function flag(){if(done||!ST.name)return;vio++;if(vio>=3){fin();return}$('#wt').textContent='این '+fa(vio)+' بار از ۳ بار است. با بار سوم آزمون تمام می‌شود.';$('#w').style.display='flex'}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flag()});window.addEventListener('blur',()=>{if(!document.hidden)flag()});
+['contextmenu','copy','cut','dragstart','paste'].forEach(e=>document.addEventListener(e,ev=>{if(!cop)ev.preventDefault()}));
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(e.key=='F12'||e.key=='PrintScreen'||(e.ctrlKey||e.metaKey)&&['u','s','p','i'].includes(k)||(!cop&&(e.ctrlKey||e.metaKey)&&['c','x','v','a'].includes(k)&&!(e.target.id=='nm'||e.target.id=='ac')))e.preventDefault()});
+window.addEventListener('beforeunload',e=>{if(ST.name&&!done){e.preventDefault();e.returnValue=''}});
+start0();
+</script></body></html>
